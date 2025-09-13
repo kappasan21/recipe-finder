@@ -1,0 +1,61 @@
+#recipe-category-section {
+  background-color: lightgray;
+  margin: 0 auto;
+  padding: 0.5rem 0;
+  border-radius: 10px;
+  width: 95%;
+}
+
+
+#recipe-category-container {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 2rem;
+}
+
+
+#recipe-category {
+  background-color: rgb(245, 235, 192);
+  padding: 1rem;
+  border-radius: 5px;
+  /* max-width: 300px; */
+  /* width: 40vw; */
+  width: 25vw;
+}
+
+
+
+#recipe-category img {
+  width: 65%;
+}
+
+
+#recipe-category-description {
+  height: 14rem;
+  overflow: auto;
+  text-align: left;
+}
+
+
+#recipe-category button {
+  background-color: green;
+  color: ivory;
+  border: none;
+  width: 20vw;
+  height: 6vh;
+}
+
+#recipe-category button:hover {
+  background-color: greenyellow;
+  color: green;
+}
+
+
+@media screen and (max-width: 430px) {
+  #recipe-category {
+    width: 80vw;
+  }
+}
